@@ -1,0 +1,4 @@
+include .coveragerc
+recursive-include mkepub *.jpg
+recursive-include mkepub *.py
+recursive-include mkepub *.woff
